@@ -1,3 +1,3 @@
-# vitrine-email
+# Marketplace-email
 
-Microsservico de envio de e-mails do Vitrine.
+Microsservico de envio de e-mails do Marketplace.
